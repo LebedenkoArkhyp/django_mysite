@@ -1,0 +1,9 @@
+from django.urls import path
+from myapp.views import index, IndexItem
+
+app_name = 'myapp'
+
+urlpatterns = [
+    path('', index),
+    path('hello/<int:my_id>/', IndexItem, name='detail'),
+]
