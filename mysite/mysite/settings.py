@@ -34,6 +34,7 @@ INSTALLED_APPS = [
     'myapp',
     "tailwind",
     "myappp", #for tailwind
+    "django.contrib.humanize",
     'django.contrib.admin',
     'django.contrib.auth',
     'django.contrib.contenttypes',
