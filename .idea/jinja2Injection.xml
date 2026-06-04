@@ -3,7 +3,9 @@
   <component name="Jinja2InjectionSettings">
     <option name="enabledFiles">
       <set>
+        <option value="$PROJECT_DIR$/mysite/myapp/templates/myapp/base.html" />
         <option value="$PROJECT_DIR$/mysite/myapp/templates/myapp/index.html" />
+        <option value="$PROJECT_DIR$/mysite/myappp/templates/base.html" />
       </set>
     </option>
   </component>
