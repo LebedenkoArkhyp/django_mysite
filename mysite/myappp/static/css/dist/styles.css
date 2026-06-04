@@ -13,8 +13,6 @@
     --color-gray-300: oklch(87.2% 0.01 258.338);
     --color-gray-400: oklch(70.7% 0.022 261.325);
     --color-gray-500: oklch(55.1% 0.027 264.364);
-    --color-gray-700: oklch(37.3% 0.034 259.733);
-    --color-gray-900: oklch(21% 0.034 264.665);
     --color-black: #000;
     --color-white: #fff;
     --spacing: 0.25rem;
@@ -315,14 +313,23 @@
   .mx-auto {
     margin-inline: auto;
   }
+  .my-5 {
+    margin-block: calc(var(--spacing) * 5);
+  }
   .mt-3 {
     margin-top: calc(var(--spacing) * 3);
+  }
+  .mt-5 {
+    margin-top: calc(var(--spacing) * 5);
   }
   .mt-10 {
     margin-top: calc(var(--spacing) * 10);
   }
   .mb-2 {
     margin-bottom: calc(var(--spacing) * 2);
+  }
+  .ml-10 {
+    margin-left: calc(var(--spacing) * 10);
   }
   .alert {
     border-width: var(--border);
@@ -372,11 +379,17 @@
   .h-8 {
     height: calc(var(--spacing) * 8);
   }
-  .h-\[400px\] {
-    height: 400px;
+  .h-200 {
+    height: calc(var(--spacing) * 200);
   }
   .h-screen {
     height: 100vh;
+  }
+  .w-1\/3 {
+    width: calc(1 / 3 * 100%);
+  }
+  .w-2\/3 {
+    width: calc(2 / 3 * 100%);
   }
   .w-8 {
     width: calc(var(--spacing) * 8);
@@ -458,6 +471,10 @@
     font-size: var(--text-base);
     line-height: var(--tw-leading, var(--text-base--line-height));
   }
+  .text-xl {
+    font-size: var(--text-xl);
+    line-height: var(--tw-leading, var(--text-xl--line-height));
+  }
   .leading-normal {
     --tw-leading: var(--leading-normal);
     line-height: var(--leading-normal);
@@ -496,12 +513,6 @@
   }
   .text-gray-500 {
     color: var(--color-gray-500);
-  }
-  .text-gray-700 {
-    color: var(--color-gray-700);
-  }
-  .text-gray-900 {
-    color: var(--color-gray-900);
   }
   .text-green-500 {
     color: var(--color-green-500);
@@ -590,18 +601,8 @@
     }
   }
   @media (width >= 64rem) {
-    .lg\:mt-16 {
-      margin-top: calc(var(--spacing) * 16);
-    }
-  }
-  @media (width >= 64rem) {
     .lg\:mt-20 {
       margin-top: calc(var(--spacing) * 20);
-    }
-  }
-  @media (width >= 64rem) {
-    .lg\:grid-cols-3 {
-      grid-template-columns: repeat(3, minmax(0, 1fr));
     }
   }
   @media (width >= 64rem) {
@@ -615,26 +616,6 @@
     }
   }
   @media (width >= 80rem) {
-    .xl\:col-3 {
-      grid-column: 3;
-    }
-  }
-  @media (width >= 80rem) {
-    .xl\:col-span-3 {
-      grid-column: span 3 / span 3;
-    }
-  }
-  @media (width >= 80rem) {
-    .xl\:row-span-3 {
-      grid-row: span 3 / span 3;
-    }
-  }
-  @media (width >= 80rem) {
-    .xl\:mt-16 {
-      margin-top: calc(var(--spacing) * 16);
-    }
-  }
-  @media (width >= 80rem) {
     .xl\:mt-28 {
       margin-top: calc(var(--spacing) * 28);
     }
@@ -642,11 +623,6 @@
   @media (width >= 80rem) {
     .xl\:inline {
       display: inline;
-    }
-  }
-  @media (width >= 80rem) {
-    .xl\:px-12 {
-      padding-inline: calc(var(--spacing) * 12);
     }
   }
 }
