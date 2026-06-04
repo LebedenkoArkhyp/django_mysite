@@ -4,7 +4,9 @@
     <option name="enabledFiles">
       <set>
         <option value="$PROJECT_DIR$/mysite/myapp/templates/myapp/base.html" />
+        <option value="$PROJECT_DIR$/mysite/myapp/templates/myapp/detail.html" />
         <option value="$PROJECT_DIR$/mysite/myapp/templates/myapp/index.html" />
+        <option value="$PROJECT_DIR$/mysite/myapp/templates/myapp/navbar.html" />
         <option value="$PROJECT_DIR$/mysite/myappp/templates/base.html" />
       </set>
     </option>

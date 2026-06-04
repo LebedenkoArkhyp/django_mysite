@@ -10,7 +10,6 @@
       "Courier New", monospace;
     --color-green-500: oklch(72.3% 0.219 149.579);
     --color-gray-50: oklch(98.5% 0.002 247.839);
-    --color-gray-200: oklch(92.8% 0.006 264.531);
     --color-gray-500: oklch(55.1% 0.027 264.364);
     --color-black: #000;
     --color-white: #fff;
@@ -251,20 +250,6 @@
       }
     }
   }
-  @layer daisyui.l1.l2.l3 {
-    .navbar {
-      display: flex;
-      width: 100%;
-      align-items: center;
-      padding: 0.5rem;
-      min-height: 4rem;
-    }
-  }
-  @layer daisyui.l1.l2 {
-    :where(.navbar) {
-      position: relative;
-    }
-  }
   .static {
     position: static;
   }
@@ -355,26 +340,14 @@
   .flex {
     display: flex;
   }
-  .h-2 {
-    height: calc(var(--spacing) * 2);
-  }
   .h-8 {
     height: calc(var(--spacing) * 8);
-  }
-  .h-18 {
-    height: calc(var(--spacing) * 18);
   }
   .h-screen {
     height: 100vh;
   }
-  .w-2 {
-    width: calc(var(--spacing) * 2);
-  }
   .w-8 {
     width: calc(var(--spacing) * 8);
-  }
-  .w-18 {
-    width: calc(var(--spacing) * 18);
   }
   .items-center {
     align-items: center;
@@ -402,14 +375,8 @@
   .border-green-500 {
     border-color: var(--color-green-500);
   }
-  .border-b-green-500 {
-    border-bottom-color: var(--color-green-500);
-  }
   .bg-gray-50 {
     background-color: var(--color-gray-50);
-  }
-  .bg-gray-200 {
-    background-color: var(--color-gray-200);
   }
   .bg-white {
     background-color: var(--color-white);
