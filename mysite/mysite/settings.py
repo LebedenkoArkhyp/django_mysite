@@ -32,6 +32,7 @@ ALLOWED_HOSTS = []
 
 INSTALLED_APPS = [
     'myapp',
+    "users",
     "tailwind",
     "myappp", #for tailwind
     "django.contrib.humanize",
