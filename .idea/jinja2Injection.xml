@@ -11,6 +11,7 @@
         <option value="$PROJECT_DIR$/mysite/myapp/templates/myapp/navbar.html" />
         <option value="$PROJECT_DIR$/mysite/myapp/templates/myapp/updateitem.html" />
         <option value="$PROJECT_DIR$/mysite/myappp/templates/base.html" />
+        <option value="$PROJECT_DIR$/mysite/users/templates/users/register.html" />
       </set>
     </option>
   </component>
