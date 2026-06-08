@@ -318,6 +318,9 @@
       max-width: 96rem;
     }
   }
+  .m-2 {
+    margin: calc(var(--spacing) * 2);
+  }
   .m-10 {
     margin: calc(var(--spacing) * 10);
   }
@@ -404,6 +407,9 @@
   }
   .grid {
     display: grid;
+  }
+  .inline {
+    display: inline;
   }
   .h-8 {
     height: calc(var(--spacing) * 8);
@@ -732,6 +738,11 @@
   @media (width >= 64rem) {
     .lg\:mt-20 {
       margin-top: calc(var(--spacing) * 20);
+    }
+  }
+  @media (width >= 64rem) {
+    .lg\:grid-cols-4 {
+      grid-template-columns: repeat(4, minmax(0, 1fr));
     }
   }
   @media (width >= 64rem) {

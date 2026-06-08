@@ -1,6 +1,8 @@
+from django.contrib.auth.models import User
 from django.shortcuts import render, redirect
 from django.http import HttpResponse
 from .models import Product
+from django.contrib.auth.decorators import login_required
 
 
 def index(request):
@@ -18,19 +20,21 @@ def IndexItem(request, my_id):
     }
     return render(request, 'myapp/detail.html', context)
 
-
+@login_required
 def add_item(request):
     if request.method == "POST":
         name = request.POST['name']
         price = request.POST['price']
         description = request.POST['description']
         image = request.FILES['upload']
+        seller = request.user
 
         item = Product(
             name=name,
             price=price,
             description=description,
-            image=image)
+            image=image,
+            seller=seller,)
         item.save()
     return render(request, 'myapp/additem.html')
 
@@ -55,4 +59,5 @@ def delete_item(request, my_id):
         return redirect("/myapp/")
     context = { 'item': item }
     return render(request, 'myapp/deleteitem.html', context)
+
 

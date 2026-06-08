@@ -11,7 +11,11 @@
         <option value="$PROJECT_DIR$/mysite/myapp/templates/myapp/navbar.html" />
         <option value="$PROJECT_DIR$/mysite/myapp/templates/myapp/updateitem.html" />
         <option value="$PROJECT_DIR$/mysite/myappp/templates/base.html" />
+        <option value="$PROJECT_DIR$/mysite/users/templates/users/login.html" />
+        <option value="$PROJECT_DIR$/mysite/users/templates/users/logout.html" />
+        <option value="$PROJECT_DIR$/mysite/users/templates/users/profile.html" />
         <option value="$PROJECT_DIR$/mysite/users/templates/users/register.html" />
+        <option value="$PROJECT_DIR$/mysite/users/templates/users/sellerprofile.html" />
       </set>
     </option>
   </component>
