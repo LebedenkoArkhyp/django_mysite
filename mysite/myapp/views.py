@@ -1,6 +1,8 @@
 from django.contrib.auth.models import User
+from django.core.paginator import Paginator
 from django.shortcuts import render, redirect
 from django.http import HttpResponse
+from django.template.context_processors import request
 from django.urls import reverse_lazy
 
 from .models import Product
@@ -10,18 +12,29 @@ from django.views.generic.edit import DeleteView
 
 
 #Функуилнальная view
-# def index(request):
-#     items = Product.objects.all()
-#     context = {
-#         'items': items
-#     }
-#     return render(request, 'myapp/index.html', context)
+def index(request):
+    items = Product.objects.all()
+
+    item_name = request.GET.get('search')
+    if item_name != '' and item_name is not None:
+        items = items.filter(name__icontains=item_name)
+
+    paginator = Paginator(items, 2)
+    page_number = request.GET.get('page')
+    page_obj = paginator.get_page(page_number)
+    context = {
+        'items': items,
+        'page_obj': page_obj,
+    }
+    return render(request, 'myapp/index.html', context)
 
 #Классовая view
-class ProductListView(ListView):
-    model = Product
-    template_name = 'myapp/index.html'
-    context_object_name = 'items'
+# class ProductListView(ListView):
+#     model = Product
+#     template_name = 'myapp/index.html'
+#     context_object_name = 'items'
+#     paginate_by = 2
+
 
 #Функуилнальная view
 # def IndexItem(request, my_id):

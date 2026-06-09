@@ -1,11 +1,11 @@
 from django.urls import path
-from myapp.views import add_item, update_item, delete_item, ProductListView, ProductDetailView, ProductDeleteView #убрано index, IndexItem,
+from myapp.views import index, add_item, update_item, delete_item, ProductDetailView, ProductDeleteView #убрано ProductListView, IndexItem,
 
 app_name = 'myapp'
 
 urlpatterns = [
-    #path('', index, name='index'),
-    path('', ProductListView.as_view(), name='index'),
+    path('', index, name='index'),
+    #path('', ProductListView.as_view(), name='index'),
     #path('hello/<int:my_id>/', IndexItem, name='detail'),
     path('hello/<int:pk>/', ProductDetailView.as_view(), name='detail'),
     path('additem/', add_item, name='add_item'),

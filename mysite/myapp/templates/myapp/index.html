@@ -12,6 +12,14 @@
         </p>
     </div>
 
+    <div class="mt-5 p-10 justify-center">
+        <h2>Search</h2>
+        <form action="" method="GET">
+            {% csrf_token %}
+            <input type="text" name="search" placeholder="Search here...">
+        </form>
+    </div>
+
     <div class="p-10 grid grid-cols-1 sm:grid-cols-1 md:grid-cols-3 xl:grid-col-3 lg:grid-col-3 gap-3">
         {% for item in items %}
         <a href="{% url 'myapp:detail' item.id %}">
@@ -26,6 +34,23 @@
             </div>
         </a>
         {% endfor %}
+    </div>
+    <div>
+        <span>
+            {% if page_obj.has_previous %}
+            <a href="?page=1">First</a>
+                <a href="?page={{ page_obj.previous_page_number }}">Previous</a>
+            {% endif %}
+        </span>
+        <span>
+            {{ page_obj }}
+        </span>
+        <span>
+            {% if page_obj.has_next %}
+            <a href="?page={{ page_obj.next_page_number }}">Next</a>
+            <a href="?page={{ page_obj.paginator.num_pages }}">Last</a>
+            {% endif %}
+        </span>
     </div>
 </main>
 {% endblock content%}
