@@ -9,6 +9,7 @@
         <option value="$PROJECT_DIR$/mysite/myapp/templates/myapp/detail.html" />
         <option value="$PROJECT_DIR$/mysite/myapp/templates/myapp/index.html" />
         <option value="$PROJECT_DIR$/mysite/myapp/templates/myapp/navbar.html" />
+        <option value="$PROJECT_DIR$/mysite/myapp/templates/myapp/product_confirm_delete.html" />
         <option value="$PROJECT_DIR$/mysite/myapp/templates/myapp/updateitem.html" />
         <option value="$PROJECT_DIR$/mysite/myappp/templates/base.html" />
         <option value="$PROJECT_DIR$/mysite/users/templates/users/login.html" />

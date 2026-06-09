@@ -1,5 +1,5 @@
 from django.urls import path
-from myapp.views import add_item, update_item, delete_item, ProductListView, ProductDetailView #убрано index, IndexItem,
+from myapp.views import add_item, update_item, delete_item, ProductListView, ProductDetailView, ProductDeleteView #убрано index, IndexItem,
 
 app_name = 'myapp'
 
@@ -10,5 +10,6 @@ urlpatterns = [
     path('hello/<int:pk>/', ProductDetailView.as_view(), name='detail'),
     path('additem/', add_item, name='add_item'),
     path('updateitem/<int:my_id>/', update_item, name='update_item'),
-    path('deleteitem/<int:my_id>/', delete_item, name='delete_item'),
+    #path('deleteitem/<int:my_id>/', delete_item, name='delete_item'),
+    path('deleteitem/<int:pk>/', ProductDeleteView.as_view(), name='delete_item'),
 ]
