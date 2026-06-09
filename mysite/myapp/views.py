@@ -3,22 +3,36 @@ from django.shortcuts import render, redirect
 from django.http import HttpResponse
 from .models import Product
 from django.contrib.auth.decorators import login_required
+from django.views.generic import ListView, DetailView
 
 
-def index(request):
-    items = Product.objects.all()
-    context = {
-        'items': items
-    }
-    return render(request, 'myapp/index.html', context)
+#Функуилнальная view
+# def index(request):
+#     items = Product.objects.all()
+#     context = {
+#         'items': items
+#     }
+#     return render(request, 'myapp/index.html', context)
 
+#Классовая view
+class ProductListView(ListView):
+    model = Product
+    template_name = 'myapp/index.html'
+    context_object_name = 'items'
 
-def IndexItem(request, my_id):
-    item = Product.objects.get(id=my_id)
-    context = {
-        'item': item
-    }
-    return render(request, 'myapp/detail.html', context)
+#Функуилнальная view
+# def IndexItem(request, my_id):
+#     item = Product.objects.get(id=my_id)
+#     context = {
+#         'item': item
+#     }
+#     return render(request, 'myapp/detail.html', context)
+
+#Классовая view
+class ProductDetailView(DetailView):
+    model = Product
+    template_name = 'myapp/detail.html'
+    context_object_name = 'items'
 
 @login_required
 def add_item(request):
